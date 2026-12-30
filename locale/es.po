@@ -770,14 +770,13 @@ msgctxt "help:esale.status,quote:"
 msgid "Sale change state draft to quotation"
 msgstr "El pedido cambia de borrador a presupuesto."
 
-#, fuzzy
 msgctxt "help:product.product,esale_available:"
 msgid ""
 "This product are available in your e-commerce. If you need not publish this "
 "product (despublish), unmark Active field in eSale section."
 msgstr ""
-"Este producto estará disponible en su comercio electrónico. Si no lo desea, "
-"desactívelo."
+"Este producto está disponible en la tienda en línea. Para dejar de "
+"publicarlo, desmarque el campo «Activo» de la sección eSale."
 
 msgctxt "help:product.product,esale_price:"
 msgid ""
@@ -1185,3 +1184,27 @@ msgstr "Cancelar"
 msgctxt "wizard_button:esale.sale.export.csv,start,export:"
 msgid "Export"
 msgstr "Exportar"
+
+msgctxt "model:esale.carrier,string:"
+msgid "Esale Carrier"
+msgstr "eSale Transportista"
+
+msgctxt "model:esale.payment,string:"
+msgid "Esale Payment"
+msgstr "eSale Tipos de pago"
+
+msgctxt "model:sale.configuration.esale,string:"
+msgid "Sale Configuration Esale"
+msgstr "Configuración ventas eSale"
+
+msgctxt "model:sale.shop-country.country,string:"
+msgid "Sale Shop - Country"
+msgstr "Tienda - País"
+
+msgctxt "model:sale.shop-ir.lang,string:"
+msgid "Sale Shop - Lang"
+msgstr "Tienda - Idioma"
+
+msgctxt "model:sale.shop-stock.location,string:"
+msgid "Sale Shop - Stock Location"
+msgstr "Tienda - Almacén"
